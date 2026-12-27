@@ -1,4 +1,4 @@
-AsBNuGRh3buQcdu8nROIBtvW+dRdXesFH9QLzHHyFWLBVsMScJsjWFb8j7+pMC2evz2TgF6DsLQC/5cFnoHwZES6eT4Jcivoy2cmjoHXnJtoS1plvQUZVL1uC6TlelrLTke7NfrP+7wJXtewXA/dUqdS4DrvX6wAOhvjXnkyb0NZdZPDR6DMo8SGQEsbv3kATvF04oOoeQrkaVfVdaYAxdZC9Gw/q7B9IlZOTQIKeKqRB4UNOmy2l/e5Dsv7Fky8Dxmu/+8oLRVa6TFwnFUP1LRQAXHsWBAqYPXe/MPe+54amTsCaAPUssSfGNHaq6OvCs7dBSrvqQpZq9A2Q72jDg==
+TxZI7hM3g8Z/qcR//V8+pPdN3o15KIQoyA6tzZhkJWBquOG8/O/d8cLA4OjItkLMwk9eEWxA7Z9elU2t5Hm8JM/IVj3AF3N8W7hIm3vfE3eDUpqywGWdIPS0B/GXhAhzieUjdanThZBG1DMeRszoAksgJhWvHpMNXncyQHkYxQD/CQshwzOaBnvS8vRJVrDeS/N2QjjN6X9xK2i23c2OWl/oPws2kFFCmdIACgHUA0RQIuN7urLifD4gU0VPBKDWPg8TTAOkvzTRQMbGDKeUhJFRDUOyaknV1ncH1M0jKFGlROorK2MSbqA+5jKVR8GIC7i+xQ66ir6k4VYRVf1Hxw==
 {
   "app": {
     "code": 14,
@@ -9,10 +9,10 @@ AsBNuGRh3buQcdu8nROIBtvW+dRdXesFH9QLzHHyFWLBVsMScJsjWFb8j7+pMC2evz2TgF6DsLQC/5cF
     "patches": []
   },
   "filter": {
-    "version": 901,
-    "minApp": 9,
-    "url": "https://raw.githubusercontent.com/IvaxBo/uatube-releases/main/filters/901.js",
-    "sha256": "30674a52147bfc57eb11e49cbedd1790b77e493704b64f3468dc1a54a5bed689"
+    "version": 1401,
+    "minApp": 13,
+    "url": "https://raw.githubusercontent.com/IvaxBo/uatube-releases/main/filters/1401.js",
+    "sha256": "592b67f6983812e86781b4542094fd99638b920a4bb8a42f1b45740d3aa839bd"
   },
   "lists": {
     "top": {
