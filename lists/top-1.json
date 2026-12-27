@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "channels": [
+    {"id": "UCByAV9NcjtfI7l7TpEuATCQ", "handle": "@vigoria", "name": "В Ігоря", "uk": "Челенджі, будівництво і життя у фургоні", "en": "Challenges, building and van life"},
+    {"id": "UCvCz9XNCdiTr04Uh_9jgFOw", "handle": "@LOLkaAnimation", "name": "LOLka", "uk": "Смішна анімація про школу", "en": "Funny animation about school"},
+    {"id": "UCulflMIQOErPM4hhxLwKXhA", "handle": "@bakiUA", "name": "Бакі", "uk": "Пригоди в Minecraft", "en": "Minecraft adventures"},
+    {"id": "UCl1eZsNzI7-Cli7nW41qxNw", "handle": "@Kavun_Minecraft", "name": "Кавун Майнкрафт", "uk": "Історії та пастки в Minecraft", "en": "Minecraft stories and traps"},
+    {"id": "UCXrURGcafy5QCwNTX2rjN0g", "handle": "@Neizhko", "name": "Неїжко", "uk": "Експерименти з їжею", "en": "Food experiments"},
+    {"id": "UC1i8TYOGOErEu7ODy4lB4tA", "handle": "@winord-ua", "name": "Вінорд", "uk": "100 днів виживання в Minecraft", "en": "100 days of survival in Minecraft"}
+  ]
+}

@@ -1,16 +1,28 @@
-lfeKS9Rkqer9JmyRkqCGhDPvnnFdIMWwFIfZV4S7DIYgvgp7tsMDh9ZSLEsvutCvhkHrLYazrmrnjruc2xFvDCz0NEp3LBeiTa50K4LIgFIF5dfz4ZFecVSWRznqFwkRWzPxCVAKfcthQC+fWI7iR7LwsJQ3RdtM5vMgDARhjhx1QKHA2aJWn9zH6mJtYQ0pdU7gpTMzZnFdGWjZGCEZaW73s/hYyLYqtz6L3X+pOuvJzcjN9ElVcPfOajrQY55SMwExC1F7N5l4BvjQ4L9TTZOq5hCx9ER8olCP9AOUOb6S6lvTIRHQQjjOZsIp2WLcdVR9TcKa8On3UO63ODirQg==
+sc9Xh0ZnFZ2YReD14JLjd4ZuzIy+ID6jprZo3YHaCscoe0lxyZPyX9ab3k86h6m6bQbTv7jxb73wQ1qv5RdCNnHfLP/rFUVMWRNp8bUPlhvjCXZQzr9QWDsmHnRb6rTviticy1R5ELZrj6UU6In1Q6uKdqEqTxnWfk3gVMZ48ry8NgZP5Xe34Xt3uO7iwXnufUuGNHHdXoVnCFEg486uDlL3C8NaRpWsWi+AjjdvtZ8/du/SBa5SpHUmDK6WBZDEhCV0Czo9Pb0mt+P3IqJ+1xTXEtoa4vSwxu87f4vsk8DwGHF6iNJnc8ps7XmtojXBf7S+/uXUogdglKMg/3sifQ==
 {
   "app": {
-    "code": 12,
-    "name": "0.12",
-    "url": "https://raw.githubusercontent.com/IvaxBo/uatube-releases/app-0.12/uatube-0.12.apk",
-    "size": 98818465,
-    "sha256": "885d79f1b7ea5d7b1e773699329f6630c2f73e564cd28054de3c4e4268f9be72"
+    "code": 13,
+    "name": "0.13",
+    "url": "https://raw.githubusercontent.com/IvaxBo/uatube-releases/app-0.13/uatube-0.13.apk",
+    "size": 98830753,
+    "sha256": "337cf60a6404461677589ce80a6155360716292d57fd3d32a591fcc87f000892"
   },
   "filter": {
     "version": 901,
     "minApp": 9,
     "url": "https://raw.githubusercontent.com/IvaxBo/uatube-releases/main/filters/901.js",
     "sha256": "30674a52147bfc57eb11e49cbedd1790b77e493704b64f3468dc1a54a5bed689"
+  },
+  "lists": {
+    "top": {
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/IvaxBo/uatube-releases/main/lists/top-1.json",
+      "sha256": "a9feaf6dd38f678eccbbd2a741e4b51d74c045e5a75906b9b36c61e0c2ce2f36"
+    },
+    "hidden": {
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/IvaxBo/uatube-releases/main/lists/hidden-1.json",
+      "sha256": "b3b7611334b808cbaf8388a53064e1b84e3bc1a2b0ca24fcd1aa805ef2f22fc0"
+    }
   }
 }
