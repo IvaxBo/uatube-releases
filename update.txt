@@ -1,11 +1,11 @@
-D2bO4KUKC/HWZQTP7wxZahRyUhizHJXGx/40gMCk5Ae6FFK7qvdOe1LgXAuYwtRmZ7XEO3DLQtBf9/eNPfkrN91R/waLiBH4jlGNOkaSb8VVXgATkgtXWkFVTyltMfRfziF5+pQ7uA8P3fPhyOeSbrIZmU5Dg6Ob+IjJS6kOUrRVbK+SNcr3IbxI1VBaRozz/xhafZloUTR1XWwCQ1MTuoOhOuSDb+XZMVTEiZpHoFaNMdCUdH2zBTuuZLAr0Aip9UE/tZVuteMhY4NE0J6oXbBR0pFbAgQULqjz+lgWrb/5EBPxHNHZIqPHo2lL3G/+xQlvALzownJxh/Yi/pFbEQ==
+U0YkklXtdTDSKgqPN79hy9vMqaR0eop9em7obul2E6YJVLnjmn1RnPlQP51ODqSceDQHbQjSM9ijLolvyhrru+W1+6noMJcre02+eEEm06qjSKoDrF5QgT6O706isenhGtHL0fa5P84DqHKA0HaL6NtLsRWDSFMX1hvT9qOG9m1BczQ5/+wqUE3RgQ8dkWqfxpMnTCT5W0+htH/0t4R8N1krJ7rOuSfVlRMPJCDHm6RfuwXh/NhKw0T+wMqjZrj/LvRQMIgDoQbXQFsGgiE2z5BYzySZXhsJHLivthaCpFdS2IbdezJpGKcSL8+XUZwHwnqVTao8xdUrlRdR+pFfNg==
 {
   "app": {
-    "code": 10,
-    "name": "0.10",
-    "url": "https://raw.githubusercontent.com/IvaxBo/uatube-releases/app-0.10/uatube-0.10.apk",
-    "size": 98802014,
-    "sha256": "f218bb2d20a5b019a38639bf7bee52bb898e9d297b2319b57e63b8e38e0ff9de"
+    "code": 11,
+    "name": "0.11",
+    "url": "https://raw.githubusercontent.com/IvaxBo/uatube-releases/app-0.11/uatube-0.11.apk",
+    "size": 98806177,
+    "sha256": "d5f7d6482287449bf87899c5688012f9ba6236358e16827a6893f8be793d3f59"
   },
   "filter": {
     "version": 901,
